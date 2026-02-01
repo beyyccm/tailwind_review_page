@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind Review Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html{scroll-behavior:smooth;}</style>
+</head>
+<body class="bg-slate-200 text-slate-900">
+
+  <!-- NAVBAR -->
+  <header class="bg-slate-100/80 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto w-[92%] max-w-6xl">
+      <nav class="flex items-center justify-between py-4">
+        <div class="flex items-center gap-3">
+          <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600/10">
+            <div class="h-4 w-4 rounded-md border-2 border-violet-600"></div>
+          </div>
+        </div>
+
+        <div class="hidden items-center gap-8 md:flex">
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-900 border-b-2 border-violet-600 pb-1" href="#home">Link</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#reviews">Link</a>
+          <a class="text-sm font-medium text-slate-700 hover:text-slate-900" href="#contact">Link</a>
+        </div>
+
+        <div class="flex items-center gap-5">
+          <div class="hidden items-center gap-2 rounded-lg bg-white px-3 py-2 shadow-sm md:flex">
+            <svg class="h-4 w-4 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+            <input class="w-56 bg-transparent text-sm outline-none placeholder:text-slate-400" placeholder="Search..." />
+          </div>
+
+          <a href="#contact" class="rounded-lg bg-violet-600 px-4 py-2 text-sm font-semibold text-white hover:bg-violet-700">
+            Log in
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="bg-slate-300/70 py-20">
+    <div class="mx-auto w-[92%] max-w-6xl text-center">
+      <h1 class="text-4xl font-extrabold leading-tight text-slate-900 sm:text-6xl">
+        Quisquam necessita<br />
+        vel <span class="text-violet-600">laborum</span><br />
+        <span class="text-violet-600">doloribus</span> delectus
+      </h1>
+      <p class="mx-auto mt-6 max-w-2xl text-sm leading-6 text-slate-700">
+        Cupiditate minima voluptate temporibus quia?<br />
+        Architecto beatae esse ab amet vero eaque explicabo!
+      </p>
+
+      <div class="mt-10 flex items-center justify-center gap-6">
+        <a href="#reviews" class="rounded-lg bg-violet-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-violet-700">
+          Get started
+        </a>
+        <a href="#contact" class="text-sm font-semibold text-slate-800 hover:text-slate-900">
+          Learn more
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="bg-slate-50 py-20">
+    <div class="mx-auto w-[92%] max-w-6xl">
+      <h2 class="text-center text-3xl font-extrabold text-slate-900 sm:text-4xl">
+        What our customers are saying about us
+      </h2>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-2">
+        <!-- CARD 1 -->
+        <article class="overflow-hidden rounded-2xl bg-white shadow-sm">
+          <div class="p-8">
+            <div class="flex justify-between text-violet-600">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M7.17 6A5.17 5.17 0 0 0 2 11.17V18a2 2 0 0 0 2 2h6v-8H6.83A1.83 1.83 0 0 1 5 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+              <svg class="h-6 w-6 opacity-60" viewBox="0 0 24 24" fill="currentColor"><path d="M17.17 6A5.17 5.17 0 0 0 12 11.17V18a2 2 0 0 0 2 2h6v-8h-3.17A1.83 1.83 0 0 1 15 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+            </div>
+
+            <p class="mt-6 text-sm italic leading-7 text-slate-700">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+            </p>
+          </div>
+
+          <div class="relative bg-violet-600 px-8 pb-8 pt-10 text-center text-white">
+            <div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-slate-600 text-white shadow-sm">
+                <span class="text-xs">▢</span>
+              </div>
+            </div>
+            <p class="text-lg font-bold">Distinctio Animi</p>
+            <p class="text-xs opacity-90">ALIQUAM ILLUM</p>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="overflow-hidden rounded-2xl bg-white shadow-sm">
+          <div class="p-8">
+            <div class="flex justify-between text-violet-600">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M7.17 6A5.17 5.17 0 0 0 2 11.17V18a2 2 0 0 0 2 2h6v-8H6.83A1.83 1.83 0 0 1 5 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+              <svg class="h-6 w-6 opacity-60" viewBox="0 0 24 24" fill="currentColor"><path d="M17.17 6A5.17 5.17 0 0 0 12 11.17V18a2 2 0 0 0 2 2h6v-8h-3.17A1.83 1.83 0 0 1 15 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+            </div>
+
+            <p class="mt-6 text-sm italic leading-7 text-slate-700">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+            </p>
+          </div>
+
+          <div class="relative bg-violet-600 px-8 pb-8 pt-10 text-center text-white">
+            <div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-slate-600 text-white shadow-sm">
+                <span class="text-xs">▢</span>
+              </div>
+            </div>
+            <p class="text-lg font-bold">Distinctio Animi</p>
+            <p class="text-xs opacity-90">ALIQUAM ILLUM</p>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="overflow-hidden rounded-2xl bg-white shadow-sm">
+          <div class="p-8">
+            <div class="flex justify-between text-violet-600">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M7.17 6A5.17 5.17 0 0 0 2 11.17V18a2 2 0 0 0 2 2h6v-8H6.83A1.83 1.83 0 0 1 5 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+              <svg class="h-6 w-6 opacity-60" viewBox="0 0 24 24" fill="currentColor"><path d="M17.17 6A5.17 5.17 0 0 0 12 11.17V18a2 2 0 0 0 2 2h6v-8h-3.17A1.83 1.83 0 0 1 15 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+            </div>
+
+            <p class="mt-6 text-sm italic leading-7 text-slate-700">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+            </p>
+          </div>
+
+          <div class="relative bg-violet-600 px-8 pb-8 pt-10 text-center text-white">
+            <div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-slate-600 text-white shadow-sm">
+                <span class="text-xs">▢</span>
+              </div>
+            </div>
+            <p class="text-lg font-bold">Distinctio Animi</p>
+            <p class="text-xs opacity-90">ALIQUAM ILLUM</p>
+          </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="overflow-hidden rounded-2xl bg-white shadow-sm">
+          <div class="p-8">
+            <div class="flex justify-between text-violet-600">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M7.17 6A5.17 5.17 0 0 0 2 11.17V18a2 2 0 0 0 2 2h6v-8H6.83A1.83 1.83 0 0 1 5 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+              <svg class="h-6 w-6 opacity-60" viewBox="0 0 24 24" fill="currentColor"><path d="M17.17 6A5.17 5.17 0 0 0 12 11.17V18a2 2 0 0 0 2 2h6v-8h-3.17A1.83 1.83 0 0 1 15 10.17V10a4 4 0 0 0 2.17-4z"/></svg>
+            </div>
+
+            <p class="mt-6 text-sm italic leading-7 text-slate-700">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+              Voluptatibus quibusdam, eligendi exercitationem molestias possimus facere.
+            </p>
+          </div>
+
+          <div class="relative bg-violet-600 px-8 pb-8 pt-10 text-center text-white">
+            <div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2">
+              <div class="flex h-14 w-14 items-center justify-center rounded-full bg-slate-600 text-white shadow-sm">
+                <span class="text-xs">▢</span>
+              </div>
+            </div>
+            <p class="text-lg font-bold">Distinctio Animi</p>
+            <p class="text-xs opacity-90">ALIQUAM ILLUM</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-slate-300/70 py-20">
+    <div class="mx-auto w-[92%] max-w-6xl">
+      <div class="mx-auto max-w-2xl rounded-2xl bg-white p-8 shadow-sm sm:p-10">
+        <h3 class="text-3xl font-extrabold text-slate-900">Contact us</h3>
+
+        <form class="mt-8 space-y-6">
+          <div>
+            <label class="text-sm font-semibold text-slate-800">Name</label>
+            <input
+              class="mt-2 w-full rounded-lg bg-slate-100 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-violet-200"
+              placeholder="Your name"
+              type="text"
+            />
+          </div>
+
+          <div>
+            <label class="text-sm font-semibold text-slate-800">Email</label>
+            <input
+              class="mt-2 w-full rounded-lg bg-slate-100 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-violet-200"
+              placeholder="Your email"
+              type="email"
+            />
+          </div>
+
+          <div>
+            <label class="text-sm font-semibold text-slate-800">Message</label>
+            <textarea
+              class="mt-2 w-full rounded-lg bg-slate-100 px-4 py-3 text-sm outline-none focus:ring-2 focus:ring-violet-200"
+              placeholder="Message..."
+              rows="4"
+            ></textarea>
+          </div>
+
+          <button type="button" class="w-full rounded-lg bg-violet-600 px-4 py-3 text-sm font-semibold text-white hover:bg-violet-700">
+            Send
+          </button>
+        </form>
+      </div>
+
+      <div class="mt-20 flex flex-col items-center justify-between gap-10 md:flex-row">
+        <div class="flex flex-wrap gap-6 text-sm text-slate-800">
+          <a class="hover:text-slate-900" href="#">Shop</a>
+          <a class="hover:text-slate-900" href="#">About</a>
+          <a class="hover:text-slate-900" href="#">Blog</a>
+          <a class="hover:text-slate-900" href="#">Pricing</a>
+          <a class="hover:text-slate-900" href="#contact">Contact</a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-600 text-white shadow-sm hover:bg-violet-700" href="#" aria-label="Instagram">
+            <span class="text-sm">◎</span>
+          </a>
+          <a class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-600 text-white shadow-sm hover:bg-violet-700" href="#" aria-label="Pinterest">
+            <span class="text-sm">P</span>
+          </a>
+          <a class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-600 text-white shadow-sm hover:bg-violet-700" href="#" aria-label="Twitter">
+            <span class="text-sm">𝕏</span>
+          </a>
+          <a class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-600 text-white shadow-sm hover:bg-violet-700" href="#" aria-label="Facebook">
+            <span class="text-sm">f</span>
+          </a>
+          <a class="flex h-11 w-11 items-center justify-center rounded-full bg-violet-600 text-white shadow-sm hover:bg-violet-700" href="#" aria-label="Google">
+            <span class="text-sm">G</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
